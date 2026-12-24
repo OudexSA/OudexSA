@@ -1,0 +1,17 @@
+### Hi, I'm Soheyb 👋
+
+I build practical open-source tools: software for export companies, and helpers for people who work with AI assistants.
+
+| Project | What it does for you |
+| --- | --- |
+| **[Oudex](https://github.com/OudexSA/Oudex)** | Free Windows program that follows an export business from the loading to the last payment: shipments, customs, invoices, client balances. French, English, Spanish, Arabic. |
+| **[Tokstretch](https://github.com/OudexSA/tokstretch)** | Short instructions that make AI answers direct, so your usage limit lasts longer. Measured with an open benchmark. |
+| **[SkillVeriq](https://github.com/OudexSA/skillveriq)** | Turns a Git repository into an agent skill and checks its commands and examples against the source. |
+
+Everything is free to use, and issues are welcome in English, French or Arabic. If one of these saves you time, a ⭐ helps others find it.
+
+<div dir="rtl">
+
+مرحباً، أنا صهيب. أطوّر أدوات حرة ومفتوحة المصدر: برنامجاً لإدارة شركات التصدير، وأدوات لمن يعمل مع مساعدي الذكاء الاصطناعي. ملاحظاتكم مرحّب بها بالعربية.
+
+</div>
